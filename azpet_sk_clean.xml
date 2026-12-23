@@ -99,7 +99,7 @@
       <g:link>https://azpet.sk/granule/29-118-eminent-adult-2615-chicken-15-kg-8591184005117.html?SubmitCurrency=1&amp;id_currency=1#/36-hmotnost-15kg</g:link>
       <g:image_link>https://azpet.sk/92232/eminent-adult-2615-chicken-15-kg.jpg</g:image_link>
       <g:availability>in stock</g:availability>
-      <g:price>32.91 EUR</g:price>
+      <g:price>32.19 EUR</g:price>
       <g:brand>Eminent</g:brand>
       <g:gtin>8591184005117</g:gtin>
       <g:condition>new</g:condition>
@@ -129,7 +129,7 @@
       <g:link>https://azpet.sk/granule/31-121-eminent-adult-large-breed-high-premium-15-kg-8591184005155.html?SubmitCurrency=1&amp;id_currency=1#/36-hmotnost-15kg</g:link>
       <g:image_link>https://azpet.sk/92234/eminent-adult-large-breed-high-premium-15-kg.jpg</g:image_link>
       <g:availability>in stock</g:availability>
-      <g:price>32.99 EUR</g:price>
+      <g:price>32.29 EUR</g:price>
       <g:brand>Eminent</g:brand>
       <g:gtin>8591184005155</g:gtin>
       <g:condition>new</g:condition>
@@ -1515,20 +1515,6 @@
       <g:price>2.70 EUR</g:price>
       <g:brand>Woolf</g:brand>
       <g:gtin>8594178550174</g:gtin>
-      <g:condition>new</g:condition>
-      <g:product_type>Naša ponuka &gt; Psy &gt; Pamlsky</g:product_type>
-      <g:custom_label_0>akcia</g:custom_label_0>
-    </item>
-    <item>
-      <g:id>3786</g:id>
-      <g:title>WOOLF Soft Lamb Filet 100 g</g:title>
-      <g:description>Pochúťka pre psov všetkých veľkostí, mäkký filet z jahňacieho mäsa. Pri výrobe sú použité bielkoviny najvyššej kvality. Pochúťky sú bez chemických prísad, konzervačných látok, alebo farbív.</g:description>
-      <g:link>https://azpet.sk/pamlsky/3786-woolf-soft-lamb-filet-100-g-8594178550198.html?SubmitCurrency=1&amp;id_currency=1</g:link>
-      <g:image_link>https://azpet.sk/91981/woolf-soft-lamb-filet-100-g.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>2.90 EUR</g:price>
-      <g:brand>Woolf</g:brand>
-      <g:gtin>8594178550198</g:gtin>
       <g:condition>new</g:condition>
       <g:product_type>Naša ponuka &gt; Psy &gt; Pamlsky</g:product_type>
       <g:custom_label_0>akcia</g:custom_label_0>
@@ -3061,12 +3047,12 @@
       <g:id>5933</g:id>
       <g:title>Alphaspirit Complete dog Soft Food - Wild Fish 200 g - 4 druhy rýb</g:title>
       <g:description>Kompletné polovlhké krmivo pre psov, bez GMO, bez múčok, obilia, lepku, konzervantov, za studena lisované</g:description>
-      <g:link>https://azpet.sk/pamlsky/5933-alphaspirit-complete-dog-soft-food-wild-fish-200-g-4-druhy-ryb-8436586300142.html?SubmitCurrency=1&amp;id_currency=1</g:link>
+      <g:link>https://azpet.sk/pamlsky/5933-alphaspirit-complete-dog-soft-food-wild-fish-200-g-4-druhy-ryb-8436586300141.html?SubmitCurrency=1&amp;id_currency=1</g:link>
       <g:image_link>https://azpet.sk/76078/alphaspirit-complete-dog-soft-food-wild-fish-200-g-4-druhy-ryb.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>1.65 EUR</g:price>
       <g:brand>Alphaspirit</g:brand>
-      <g:gtin>8436586300142</g:gtin>
+      <g:gtin>8436586300141</g:gtin>
       <g:condition>new</g:condition>
       <g:product_type>Naša ponuka &gt; Psy &gt; Pamlsky</g:product_type>
       <g:custom_label_0>akcia</g:custom_label_0>
@@ -3935,7 +3921,7 @@
       <g:image_link>https://azpet.sk/76799/humac-natur-afm-liquid-30-ml-aplikator.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>38.00 EUR</g:price>
-      <g:brand>AZ-PET</g:brand>
+      <g:brand>Humac</g:brand>
       <g:gtin>8588004414396</g:gtin>
       <g:condition>new</g:condition>
       <g:product_type>Naša ponuka &gt; Psy &gt; Potreby pre psov &gt; Vitamíny, liečiva</g:product_type>
@@ -3948,7 +3934,7 @@
       <g:image_link>https://azpet.sk/76801/humac-natur-afm-liquid-5-l.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>117.97 EUR</g:price>
-      <g:brand>AZ-PET</g:brand>
+      <g:brand>Humac</g:brand>
       <g:gtin>8588004414266</g:gtin>
       <g:condition>new</g:condition>
       <g:product_type>Naša ponuka &gt; Psy &gt; Potreby pre psov &gt; Vitamíny, liečiva</g:product_type>
@@ -4377,7 +4363,7 @@
       <g:image_link>https://azpet.sk/77341/natures-p-dog-adult-all-breed-poultry-12-kg.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>44.08 EUR</g:price>
-      <g:brand>AZ-PET</g:brand>
+      <g:brand>Nature´s Protection</g:brand>
       <g:gtin>4771317457400</g:gtin>
       <g:condition>new</g:condition>
       <g:product_type>Naša ponuka &gt; Psy &gt; Granule</g:product_type>
@@ -4390,7 +4376,7 @@
       <g:image_link>https://azpet.sk/77343/natures-p-dog-adult-large-breed-poultry-12-kg.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>44.08 EUR</g:price>
-      <g:brand>AZ-PET</g:brand>
+      <g:brand>Nature´s Protection</g:brand>
       <g:gtin>4771317457424</g:gtin>
       <g:condition>new</g:condition>
       <g:product_type>Naša ponuka &gt; Psy &gt; Granule</g:product_type>
@@ -4621,12 +4607,11 @@
     <item>
       <g:id>7022</g:id>
       <g:title>Náhubok Baskerville plast čierny pre psa veľ.4</g:title>
-      <g:description>Robustný, ergonomicky tvarovaný náhubok je vyrobený z kvalitného plastu. Materiál je pevný, vysoko odolný a zároveň komfortné, poddajný a jemný na dotyk.</g:description>
       <g:link>https://azpet.sk/postroje/7022-nahubok-baskerville-plast-cierny-pre-psa-vel4-886284624206.html?SubmitCurrency=1&amp;id_currency=1</g:link>
       <g:image_link>https://azpet.sk/78223/nahubok-baskerville-plast-cierny-pre-psa-vel4.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>17.10 EUR</g:price>
-      <g:brand>AZ-PET</g:brand>
+      <g:brand>Baskerville</g:brand>
       <g:gtin>886284624206</g:gtin>
       <g:condition>new</g:condition>
       <g:product_type>Naša ponuka &gt; Psy &gt; Potreby pre psov &gt; Obojky, Postroje, Vodítka,  Náhubky</g:product_type>
@@ -4745,13 +4730,13 @@
     </item>
     <item>
       <g:id>7042</g:id>
-      <g:title>Natures P KONZERVA dog adult lamb 800 g</g:title>
+      <g:title>Natures Protection Adult lamb 800 g</g:title>
       <g:description>Kompletné krmivo pre dospelých psov s jahňacím mäsom pre dospelých psov všetkých plemien</g:description>
       <g:link>https://azpet.sk/tasticky-salamy-mlieko/7042-natures-p-konzerva-dog-adult-lamb-800-g-4771317246325.html?SubmitCurrency=1&amp;id_currency=1</g:link>
       <g:image_link>https://azpet.sk/78263/natures-p-konzerva-dog-adult-lamb-800-g.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>4.90 EUR</g:price>
-      <g:brand>AZ-PET</g:brand>
+      <g:brand>Nature´s Protection</g:brand>
       <g:gtin>4771317246325</g:gtin>
       <g:condition>new</g:condition>
       <g:product_type>Naša ponuka &gt; Psy &gt; Taštičky, konzervy, salámy, mlieko</g:product_type>
@@ -5239,13 +5224,13 @@
     </item>
     <item>
       <g:id>7440</g:id>
-      <g:title>Natures P dog senior all breed poultry 7+ 4 kg</g:title>
+      <g:title>Natures Protection dog senior All Breed poultry 7+ 4 kg</g:title>
       <g:description>Kompletné krmivo pre starších psov všetkých plemien - od 7 roku</g:description>
       <g:link>https://azpet.sk/granule/7440-natures-p-dog-senior-all-breed-poultry-7-4-kg-4771317243270.html?SubmitCurrency=1&amp;id_currency=1</g:link>
       <g:image_link>https://azpet.sk/79027/natures-p-dog-senior-all-breed-poultry-7-4-kg.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>20.07 EUR</g:price>
-      <g:brand>AZ-PET</g:brand>
+      <g:brand>Nature´s Protection</g:brand>
       <g:gtin>4771317243270</g:gtin>
       <g:condition>new</g:condition>
       <g:product_type>Naša ponuka &gt; Psy &gt; Granule</g:product_type>
@@ -5258,7 +5243,7 @@
       <g:image_link>https://azpet.sk/79029/natures-p-dog-senior-all-breed-poultry-7-12-kg.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>44.08 EUR</g:price>
-      <g:brand>AZ-PET</g:brand>
+      <g:brand>Nature´s Protection</g:brand>
       <g:gtin>4771317457561</g:gtin>
       <g:condition>new</g:condition>
       <g:product_type>Naša ponuka &gt; Psy &gt; Granule</g:product_type>
@@ -5284,7 +5269,7 @@
       <g:image_link>https://azpet.sk/79033/natures-p-dog-adult-all-breed-lamb-4-kg.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>20.07 EUR</g:price>
-      <g:brand>AZ-PET</g:brand>
+      <g:brand>Nature´s Protection</g:brand>
       <g:gtin>4771317457493</g:gtin>
       <g:condition>new</g:condition>
       <g:product_type>Naša ponuka &gt; Psy &gt; Granule</g:product_type>
@@ -5305,13 +5290,13 @@
     </item>
     <item>
       <g:id>7448</g:id>
-      <g:title>Pamlsok Natures P Superior Care white dog Hypoallergenic &amp; Digestive Care Grain free Salmon 110 g</g:title>
+      <g:title>Natures Protection Superior Care white dog Hypoallergenic &amp; Digestive Care Grain free Salmon 110 g</g:title>
       <g:description>doplnok stravy- pochúťka s lososom, určený pre mladých psov s bielou a svetlou srsťou so sklonom k potravinovým alergiám.</g:description>
       <g:link>https://azpet.sk/pamlsky/7448-pamlsok-natures-p-superior-care-white-dog-hypoallergenic-digestive-care-grain-free-salmon-110-g-4771317471994.html?SubmitCurrency=1&amp;id_currency=1</g:link>
       <g:image_link>https://azpet.sk/79041/pamlsok-natures-p-superior-care-white-dog-hypoallergenic-digestive-care-grain-free-salmon-110-g.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>2.02 EUR</g:price>
-      <g:brand>AZ-PET</g:brand>
+      <g:brand>Nature´s Protection</g:brand>
       <g:gtin>4771317471994</g:gtin>
       <g:condition>new</g:condition>
       <g:product_type>Naša ponuka &gt; Psy &gt; Pamlsky</g:product_type>
@@ -5325,7 +5310,7 @@
       <g:image_link>https://azpet.sk/79043/pamlsok-natures-p-superior-care-white-dog-hypoallergenic-dental-care-grain-free-white-fish-150-g.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>2.57 EUR</g:price>
-      <g:brand>AZ-PET</g:brand>
+      <g:brand>Nature´s Protection</g:brand>
       <g:gtin>4771317472021</g:gtin>
       <g:condition>new</g:condition>
       <g:product_type>Naša ponuka &gt; Psy &gt; Pamlsky</g:product_type>
@@ -5709,19 +5694,6 @@
       <g:product_type>Naša ponuka &gt; Akvaristika &gt; Prípravky na úprava vody</g:product_type>
     </item>
     <item>
-      <g:id>8193</g:id>
-      <g:title>Farmina N&amp;D dog BROWN (GF) adult mini, spirulina &amp; carrot, lamb 2 kg</g:title>
-      <g:description>Krmivo pre psy malého vzrastu. Špeciálne vyvinutý pre hnedé psy, aby srsť vyzerala jemnejšia a lesklejšia.</g:description>
-      <g:link>https://azpet.sk/granule/8193-farmina-nd-dog-brown-gf-adult-mini-spirulina-carrot-lamb-2-kg-8010276041029.html?SubmitCurrency=1&amp;id_currency=1</g:link>
-      <g:image_link>https://azpet.sk/80424/farmina-nd-dog-brown-gf-adult-mini-spirulina-carrot-lamb-2-kg.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>26.70 EUR</g:price>
-      <g:brand>Farmina</g:brand>
-      <g:gtin>8010276041029</g:gtin>
-      <g:condition>new</g:condition>
-      <g:product_type>Naša ponuka &gt; Psy &gt; Granule</g:product_type>
-    </item>
-    <item>
       <g:id>8205</g:id>
       <g:title>N&amp;D Quinoa Adult Medium &amp; Maxi Skin &amp; Coat Venison 7 kg</g:title>
       <g:description>Funkčné kompletné krmivo pre dospelé psy. Srnčie mäso, quinoa, kokos a kurkuma.</g:description>
@@ -5775,13 +5747,13 @@
     </item>
     <item>
       <g:id>8320</g:id>
-      <g:title>Natures P PRO Superior care black dog GF adult poultry all breeds NEW 10 kg</g:title>
+      <g:title>Natures Protection Superior care black dog GF adult poultry 10 kg</g:title>
       <g:description>Superprémiové krmivo pre dospelých psov všetkých plemien s čiernou srsťou.Hydinové mäso36%(sušené a jemne zomleté),ryža,bataty,losos(sušený a jemne zomletý),jačmeň,hyd.tuk,dužina cukrovej repy,pivné kvasnice,hrášok,ľanové semeno,extrakt z čakanky,juk</g:description>
       <g:link>https://azpet.sk/granule/8320-natures-p-pro-superior-care-black-dog-gf-adult-poultry-all-breeds-new-10-kg-4771317476234.html?SubmitCurrency=1&amp;id_currency=1</g:link>
       <g:image_link>https://azpet.sk/80649/natures-p-pro-superior-care-black-dog-gf-adult-poultry-all-breeds-new-10-kg.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>49.00 EUR</g:price>
-      <g:brand>AZ-PET</g:brand>
+      <g:brand>Nature´s Protection</g:brand>
       <g:gtin>4771317476234</g:gtin>
       <g:condition>new</g:condition>
       <g:product_type>Naša ponuka &gt; Psy &gt; Granule</g:product_type>
@@ -5789,7 +5761,6 @@
     <item>
       <g:id>8389</g:id>
       <g:title>Oblečenie Samohýl - Vesta Tulák Splendor srdiečko 45 cm</g:title>
-      <g:description>Funkčná softshellová vesta.Vysoko kvalitný trojvrstvový softshell má vynikajúce termo- a hydroizolačné vlastnosti,vysokú priedušnosť a elastickosť. Vesta je tvarovaná anatomicky tak, aby psa neobmedzovala v pohybe.</g:description>
       <g:link>https://azpet.sk/oblecenie/8389-oblecenie-samohyl-vesta-tulak-splendor-srdiecko-45-cm-8595568680716.html?SubmitCurrency=1&amp;id_currency=1</g:link>
       <g:image_link>https://azpet.sk/80783/oblecenie-samohyl-vesta-tulak-splendor-srdiecko-45-cm.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -6192,24 +6163,26 @@
     </item>
     <item>
       <g:id>8723</g:id>
-      <g:title>Natures P Lifestyle care cat adult white fish 1,5 kg</g:title>
+      <g:title>Natures Protection Lifestyle care cat adult white fish 1,5 kg</g:title>
+      <g:description>Kompletná každodenná výživa Vyvážená receptúra pre zdravú kondíciu každý deň Nature&apos;s Protection Lifestyle care cat adult white fish 1,5 kg je kompletné krmivo pre dospelé mačky s hlavným zdrojom bielkovín biela ryba. Balenie: 1,5 kg.</g:description>
       <g:link>https://azpet.sk/granule/8723-natures-p-lifestyle-care-cat-adult-white-fish-15-kg-4771317459596.html?SubmitCurrency=1&amp;id_currency=1</g:link>
       <g:image_link>https://azpet.sk/81383/natures-p-lifestyle-care-cat-adult-white-fish-15-kg.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>14.45 EUR</g:price>
-      <g:brand>AZ-PET</g:brand>
+      <g:brand>Nature´s Protection</g:brand>
       <g:gtin>4771317459596</g:gtin>
       <g:condition>new</g:condition>
       <g:product_type>Naša ponuka &gt; Mačky &gt; Granule</g:product_type>
     </item>
     <item>
       <g:id>8725</g:id>
-      <g:title>Natures P Lifestyle cat kitten salmon 1,5 kg</g:title>
+      <g:title>Natures Protection Lifestyle cat kitten salmon 1,5 kg</g:title>
+      <g:description>Výživa pre zdravý rast Kompletná výživa pre rast, učenie a každodenné objavovanie Nature&apos;s Protection Lifestyle cat kitten salmon 1,5 kg je kompletné krmivo pre mačiatka</g:description>
       <g:link>https://azpet.sk/granule/8725-natures-p-lifestyle-cat-kitten-salmon-15-kg-4771317459534.html?SubmitCurrency=1&amp;id_currency=1</g:link>
       <g:image_link>https://azpet.sk/81387/natures-p-lifestyle-cat-kitten-salmon-15-kg.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>14.45 EUR</g:price>
-      <g:brand>AZ-PET</g:brand>
+      <g:brand>Nature´s Protection</g:brand>
       <g:gtin>4771317459534</g:gtin>
       <g:condition>new</g:condition>
       <g:product_type>Naša ponuka &gt; Mačky &gt; Granule</g:product_type>
@@ -6217,11 +6190,12 @@
     <item>
       <g:id>8727</g:id>
       <g:title>Pamlsok Natures P Superior care white dog adult oral care all breed 150 g</g:title>
+      <g:description>Nature&apos;s Protection Superior Care Dogs Adult Daily Oral Care je prémiový doplnok stravy s hmyzom vyvinutý špeciálne pre dospelých psov všetkých plemien</g:description>
       <g:link>https://azpet.sk/pamlsky/8727-pamlsok-natures-p-superior-care-white-dog-adult-oral-care-all-breed-150-g-4771317476524.html?SubmitCurrency=1&amp;id_currency=1</g:link>
       <g:image_link>https://azpet.sk/81391/pamlsok-natures-p-superior-care-white-dog-adult-oral-care-all-breed-150-g.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>3.07 EUR</g:price>
-      <g:brand>AZ-PET</g:brand>
+      <g:brand>Nature´s Protection</g:brand>
       <g:gtin>4771317476524</g:gtin>
       <g:condition>new</g:condition>
       <g:product_type>Naša ponuka &gt; Psy &gt; Pamlsky</g:product_type>
@@ -6242,7 +6216,8 @@
     </item>
     <item>
       <g:id>8740</g:id>
-      <g:title>Natures P dog adult small breed salmon 500 g</g:title>
+      <g:title>Nature&apos;s Protection Dog Adult Mini Extra Salmon 0,5 kg</g:title>
+      <g:description>Kompletná každodenná výživa Vyvážená receptúra pre zdravú kondíciu každý deň Nature&apos;s Protection dog adult small breed salmon 500 g je kompletné krmivo pre dospelé ps</g:description>
       <g:link>https://azpet.sk/granule/8740-natures-p-dog-adult-small-breed-salmon-500-g-4771317457363.html?SubmitCurrency=1&amp;id_currency=1</g:link>
       <g:image_link>https://azpet.sk/81417/natures-p-dog-adult-small-breed-salmon-500-g.jpg</g:image_link>
       <g:availability>in stock</g:availability>
@@ -6280,12 +6255,13 @@
     </item>
     <item>
       <g:id>8745</g:id>
-      <g:title>Natures P Superior care VET dermatosis dog adult dietetic all breeds salmon 1,5 kg</g:title>
+      <g:title>Nature&apos;s Protection Superior Care Veterinary Diet Dermatosis Salmon Adult All Breeds 1,5 kg</g:title>
+      <g:description>Veterinárna diéta pre kožu a srsť Dietetická výživa na podporu funkcie kože pri dermatózach a nadmernom vypadávaní srsti</g:description>
       <g:link>https://azpet.sk/granule/8745-natures-p-superior-care-vet-dermatosis-dog-adult-dietetic-all-breeds-salmon-15-kg-4771317475800.html?SubmitCurrency=1&amp;id_currency=1</g:link>
       <g:image_link>https://azpet.sk/81427/natures-p-superior-care-vet-dermatosis-dog-adult-dietetic-all-breeds-salmon-15-kg.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>11.22 EUR</g:price>
-      <g:brand>AZ-PET</g:brand>
+      <g:brand>Nature´s Protection</g:brand>
       <g:gtin>4771317475800</g:gtin>
       <g:condition>new</g:condition>
       <g:product_type>Naša ponuka &gt; Psy &gt; Granule</g:product_type>
@@ -19919,19 +19895,6 @@
       <g:product_type>Naša ponuka &gt; Hlodavce &gt; Potreby pre hlodavcov &gt; Domčeky, kolotoče, preliezky, pelechy</g:product_type>
     </item>
     <item>
-      <g:id>15697</g:id>
-      <g:title>Obojok Active Dog Mellow M limetka 2,5x35-51cm</g:title>
-      <g:description>Obojky Active Dog MELLOW sú nevšedné, komfortné, designové a pevné obojky pre psov v 6 rôznych farebných variantoch.</g:description>
-      <g:link>https://azpet.sk/postroje/15697-obojok-active-dog-mellow-m-limetka-25x35-51cm-8595681801012.html?SubmitCurrency=1&amp;id_currency=1</g:link>
-      <g:image_link>https://azpet.sk/87375/obojok-active-dog-mellow-m-limetka-25x35-51cm.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>5.55 EUR</g:price>
-      <g:brand>ACTIVE DOG</g:brand>
-      <g:gtin>8595681801012</g:gtin>
-      <g:condition>new</g:condition>
-      <g:product_type>Naša ponuka &gt; Psy &gt; Potreby pre psov &gt; Obojky, Postroje, Vodítka,  Náhubky</g:product_type>
-    </item>
-    <item>
       <g:id>15698</g:id>
       <g:title>Hračka Trixie lopta s otvorom na kŕmenie pre hlodavce 7cm</g:title>
       <g:description>Aktuálna farba závisí od aktuálnej skladovej dostupnosti.</g:description>
@@ -23812,6 +23775,19 @@
       <g:gtin>4011905245744</g:gtin>
       <g:condition>new</g:condition>
       <g:product_type>Naša ponuka &gt; Mačky &gt; Potreby pre mačky &gt; Misky, fontány</g:product_type>
+    </item>
+    <item>
+      <g:id>19420</g:id>
+      <g:title>Trixie Brizon zimná bunda čierna M 50cm</g:title>
+      <g:description>Hrejivý zimný kabát pre psov.</g:description>
+      <g:link>https://azpet.sk/oblecenie/19420-trixie-brizon-zimna-bunda-cierna-m-50cm-4011905679464.html?SubmitCurrency=1&amp;id_currency=1</g:link>
+      <g:image_link>https://azpet.sk/91373/trixie-brizon-zimna-bunda-cierna-m-50cm.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>39.19 EUR</g:price>
+      <g:brand>TRIXIE</g:brand>
+      <g:gtin>4011905679464</g:gtin>
+      <g:condition>new</g:condition>
+      <g:product_type>Naša ponuka &gt; Psy &gt; Potreby pre psov &gt; Oblečenie</g:product_type>
     </item>
     <item>
       <g:id>19421K9</g:id>
